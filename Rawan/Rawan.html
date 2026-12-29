@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160b2b">
+  <title>Our Little Universe | Rawan ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <section class="screen login-screen" id="loginScreen">
+    <div class="planet planet-one"></div><div class="planet planet-two"></div>
+    <div class="login-box glass reveal">
+      <div class="big-heart">❤️</div>
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h1>RAWAN</h1>
+      <p class="subtitle">You Are My Favorite Universe</p>
+      <div class="lock">🔐</div>
+      <h2>Welcome To Our Universe</h2>
+      <p class="description">A little universe made especially for you.</p>
+      <label class="sr-only" for="password">Secret password</label>
+      <input type="password" id="password" placeholder="Enter Your Secret Password" autocomplete="off">
+      <button class="primary-btn" id="unlockBtn">UNLOCK MY UNIVERSE ❤️</button>
+      <p id="error" role="alert"></p>
+      <div class="footer">Made With Love For Rawan ♡</div>
+    </div>
+  </section>
+
+  <section class="screen welcome-screen hidden" id="welcomeScreen">
+    <div class="welcome-content reveal">
+      <div class="orbit"><span class="orbit-heart">❤️</span><i class="orbit-dot"></i></div>
+      <p class="eyebrow">IN A SKY FULL OF STARS</p>
+      <h1 class="rawan-title">RAWAN</h1>
+      <p class="welcome-subtitle">You Are My Whole Universe</p>
+      <p class="welcome-text">In a universe full of stars,<br>you are my favorite one.</p>
+      <button class="primary-btn" id="startStory">START OUR STORY ✨</button>
+    </div>
+  </section>
+
+  <main class="main-page hidden" id="mainPage">
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <span class="hero-heart">💗</span>
+      <p class="eyebrow">A UNIVERSE MADE FOR ONE PERSON</p>
+      <h1>Our Little Universe</h1>
+      <h2>RAWAN <span>❤️</span></h2>
+      <p>Every universe has a special star.<br><strong>Mine is YOU.</strong></p>
+      <a class="scroll-cue" href="#ourDays">SCROLL TO EXPLORE <span>↓</span></a>
+    </header>
+
+    <section class="days-section reveal" id="ourDays">
+      <div class="section-kicker">OUR TIME TOGETHER</div>
+      <h2>Every day is a new memory ✨</h2>
+      <p class="section-description">وكل يوم معاكي حكاية بحبها أكتر من اللي قبلها.</p>
+      <div class="days-card glass">
+        <div class="days-icon">🗓️</div>
+        <div class="days-number" id="daysCount">❤️</div>
+        <div class="days-label" id="daysLabel">beautiful days together</div>
+        <small id="daysNote">A little more time, a lot more love.</small>
+      </div>
+    </section>
+
+    <section class="music-section reveal" id="ourSong">
+      <div class="section-kicker">OUR SOUNDTRACK</div>
+      <h2>🎵 Our Special Song</h2>
+      <p class="section-description">A song that reminds me of you.</p>
+      <div class="music-player glass">
+        <div class="music-disc" id="musicDisc">🎧</div>
+        <div class="music-info">
+          <h3>Our Song ❤️</h3>
+          <span>Made with love for Rawan</span>
+          <div class="progress-wrap">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="songProgress" min="0" max="100" value="0" aria-label="Song progress">
+            <span id="duration">0:00</span>
+          </div>
+        </div>
+        <button id="musicButton" class="play-button" aria-label="Play song">▶</button>
+        <audio id="loveSong" preload="metadata">
+          <source src="song.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <p class="music-hint" id="musicHint">اضغطي تشغيل واسمعي أغنيتنا سوا 💗</p>
+    </section>
+
+    <section class="gallery-section reveal" id="memories">
+      <div class="section-kicker">LITTLE MOMENTS, BIG FEELINGS</div>
+      <h2>📸 My Favorite Memories</h2>
+      <p class="section-description">16 pictures, but one special person.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="surprise-section reveal">
+      <div class="section-kicker">A LITTLE SECRET</div>
+      <h2>There is something for you 💌</h2>
+      <p class="section-description">ظرف صغير جواه كلام من قلبي ليكي.</p>
+      <button class="envelope-button" id="openLetter" aria-label="Open your love letter">
+        <span class="envelope">💌</span><span>OPEN YOUR LETTER</span>
+      </button>
+    </section>
+
+    <section class="letter-section reveal" id="loveLetter">
+      <div class="letter-card glass">
+        <div class="letter-heart">💌</div>
+        <h2>رسالة مخصوص ليكي يا رورا</h2>
+        <div class="letter-text" id="letterText"></div>
+        <div class="letter-footer">بحبك يا رورا 😘❣️</div>
+      </div>
+    </section>
+
+    <section class="final-section reveal">
+      <div class="final-heart">❤️</div>
+      <p class="eyebrow">MY FAVORITE PERSON, IN EVERY UNIVERSE</p>
+      <h2>I LOVE YOU RAWAN</h2>
+      <p>In Every Universe, I Choose You.</p>
+      <div class="forever">Forever & Always ♡</div>
+      <button class="back-top" id="backToTop">BACK TO OUR UNIVERSE ↑</button>
+    </section>
+    <footer>Made with ❤️ especially for Rawan</footer>
+  </main>
+
+  <div class="image-viewer hidden" id="imageViewer" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="close-viewer" id="closeViewer" aria-label="Close">✕</button>
+    <button class="viewer-arrow" id="prevImage" aria-label="Previous photo">❮</button>
+    <img src="" id="viewerImage" alt="A memory with Rawan">
+    <button class="viewer-arrow" id="nextImage" aria-label="Next photo">❯</button>
+    <p id="imageCounter"></p>
+  </div>
+
+  <div class="letter-modal hidden" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card glass">
+      <button class="modal-close" id="closeLetter" aria-label="Close">✕</button>
+      <div class="modal-envelope">💌</div>
+      <p class="eyebrow">JUST FOR YOU, RAWAN</p>
+      <h2 id="modalTitle">رسالة من قلبي ليكي</h2>
+      <p>مش لازم يكون فيه مناسبة عشان أقولك إن وجودك في حياتي من أحلى الحاجات اللي حصلتلي. ❤️</p>
+      <button class="primary-btn" id="readFullLetter">اقري رسالتي كاملة</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
